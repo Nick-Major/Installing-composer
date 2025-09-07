@@ -1,0 +1,16 @@
+{
+    "name": "nick-major/nick-major",
+    "description": "Composer",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Nick-Major",
+            "email": "divanchik26@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require-dev": {
+        "psr/log": "^3.0"
+    }
+}
